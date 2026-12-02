@@ -1,0 +1,4 @@
+No credentials:
+HTTP 401
+Default credentials tomcat:tomcat:
+HTTP 200

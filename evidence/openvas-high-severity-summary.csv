@@ -1,0 +1,61 @@
+severity_cvss,host,port,finding_name
+10.0,172.28.0.14,8080/tcp,Apache Tomcat End of Life (EOL) Detection - Linux
+10.0,172.28.0.12,445/tcp,Samba Command Injection Vulnerability (CVE-2025-10230)
+10.0,172.28.0.12,445/tcp,Samba End of Life (EOL) Detection
+9.9,172.28.0.13,6379/tcp,"Redis Multiple Vulnerabilities (Oct 2025, RediShell)"
+9.8,172.28.0.14,8080/tcp,Apache Tomcat RCE Vulnerability (Mar 2025) - Linux
+9.8,172.28.0.12,445/tcp,Samba Server 'CVE-2017-14746' Use-after-free Vulnerability
+9.8,172.28.0.14,8080/tcp,Apache Tomcat Rewrite Rule Bypass Vulnerability (Apr 2025) - Linux
+9.8,172.28.0.13,6379/tcp,Redis RCE Vulnerability (GHSA-39h2-x6c4-6w4c)
+9.8,172.28.0.14,8080/tcp,Apache Tomcat Manager/Host Manager/Server Status Default/Hardcoded Credentials (HTTP)
+9.8,172.28.0.12,445/tcp,Samba RCE Vulnerability (SambaCry)
+9.8,172.28.0.14,8080/tcp,Apache Tomcat 'CORS Filter' Setting Security Bypass Vulnerability
+9.8,172.28.0.12,445/tcp,Samba Elevation of Privilege Vulnerability (CVE-2022-45141)
+9.8,172.28.0.14,8009/tcp,Apache Tomcat AJP RCE Vulnerability (Ghostcat) - Active Check
+8.8,172.28.0.12,445/tcp,Samba Multiple Vulnerabilities (Jul 2022)
+8.8,172.28.0.12,445/tcp,Samba Buffer Overflow Vulnerability (CVE-2022-42898)
+8.8,172.28.0.12,445/tcp,Samba Privilege Escalation Vulnerability (CVE-2022-32744)
+8.8,172.28.0.12,445/tcp,Samba Impersonation Vulnerability (CVE-2022-0336)
+8.8,172.28.0.13,6379/tcp,"Redis 2.6 < 6.2.16, 7.0.0. < 7.2.6, 7.4.0 RCE vulnerability"
+8.8,172.28.0.13,6379/tcp,"Redis < 5.0.14, 6.0.x < 6.0.16, 6.1.x < 6.2.6 Multiple Vulnerabilities"
+8.8,172.28.0.13,6379/tcp,Redis Integer Overflow Vulnerability (GHSA-hgj8-vff2-7cjf)
+8.8,172.28.0.12,445/tcp,Samba RCE Vulnerability (CVE-2021-44142)
+8.8,172.28.0.12,445/tcp,"Samba 4.x Multiple Vulnerabilities (CVE-2018-1050, CVE-2018-1057)"
+8.8,172.28.0.13,6379/tcp,Redis Stack Overflow Vulnerability (GHSA-p486-xggp-782c)
+8.8,172.28.0.12,445/tcp,Samba 'libsmbclient' Heap Buffer Overflow Vulnerability (Aug 2018)
+8.8,172.28.0.12,445/tcp,"Samba 4.0.0 < 4.13.14, 4.14.0 < 4.14.10, 4.15.0 < 4.15.2 Multiple Vulnerabilities"
+8.8,172.28.0.13,6379/tcp,"Redis < 6.0.20, 6.2.x < 6.2.13, 7.x < 7.0.12 Heap Overflow Vulnerability"
+8.1,172.28.0.12,445/tcp,Samba Multiple Vulnerabilities (Dec 2022)
+8.1,172.28.0.12,445/tcp,Samba Man in the Middle Security Bypass Vulnerability (Heimdal)
+8.1,172.28.0.12,445/tcp,"Samba 3.0.0 < 4.13.14, 4.14.0 < 4.14.10, 4.15.0 < 4.15.2 Multiple Vulnerabilities"
+8.1,172.28.0.14,8080/tcp,Apache Tomcat 'CGI Servlet' MITM Vulnerability
+7.8,172.28.0.13,6379/tcp,Redis Buffer Overflow Vulnerability (GHSA-rp2m-q4j6-gr43)
+7.8,172.28.0.14,8080/tcp,Apache Tomcat Multiple DoS Vulnerabilities (Jul 2025) - Linux
+7.8,172.28.0.14,8080/tcp,Apache Tomcat HTTP/2 Protocol DoS Vulnerability (MadeYouReset) - Linux
+7.8,172.28.0.14,8080/tcp,Apache Tomcat DoS Vulnerability (Jul 2025) - Linux
+7.8,172.28.0.14,8080/tcp,Apache Tomcat DoS Vulnerability (Jul 2024) - Linux
+7.8,172.28.0.14,8080/tcp,Apache Tomcat Session Fixation Vulnerability (Aug 2025) - Linux
+7.8,172.28.0.13,6379/tcp,Redis < 6.2.7 Multiple Vulnerabilities
+7.8,172.28.0.13,6379/tcp,Redis DoS Vulnerability (GHSA-4q32-c38c-pwgq)
+7.8,172.28.0.13,6379/tcp,Redis DoS Vulnerability (GHSA-r67f-p999-2gff)
+7.8,172.28.0.14,8080/tcp,Apache Tomcat Multiple Vulnerabilities (Jun 2025) - Linux
+7.7,172.28.0.13,6379/tcp,Redis < 6.0.3 Integer Overflow Vulnerability
+7.5,172.28.0.12,445/tcp,Samba Server 'CVE-2017-15275' Heap Memory Information Leak
+7.5,172.28.0.13,6379/tcp,Redis Integer Overflow Vulnerability (GHSA-8wxq-j7rp-g8wj)
+7.5,172.28.0.14,8080/tcp,Apache Tomcat Clustering DoS Vulnerability (May 2022)
+7.5,172.28.0.12,445/tcp,Samba Multiple Vulnerabilities (Sep 2022)
+7.5,172.28.0.14,8080/tcp,Apache Tomcat DoS Vulnerability (Feb 2023) - Linux
+7.5,172.28.0.12,445/tcp,Samba Missing ACL Vulnerability (CVE-2020-25720)
+7.5,172.28.0.13,6379/tcp,Redis Server No Password (TCP)
+7.5,172.28.0.14,8080/tcp,Apache Tomcat Security Bypass Vulnerability - Linux
+7.5,172.28.0.12,445/tcp,Samba DoS Vulnerability (CVE-2020-10745)
+7.5,172.28.0.14,8080/tcp,Apache Tomcat 'Hostname Verification' Security Bypass Vulnerability - Linux
+7.5,172.28.0.14,8080/tcp,Apache Tomcat 'UTF-8 Decoder' Denial of Service Vulnerability - Linux
+7.5,172.28.0.12,445/tcp,"Samba Multiple DoS Vulnerabilities (CVE-2020-10745, CVE-2020-14303)"
+7.5,172.28.0.12,445/tcp,Samba Multiple Vulnerabilities (Jul 2023)
+7.5,172.28.0.12,445/tcp,Samba 4.x Multiple DoS Vulnerabilities (Mar 2021)
+7.5,172.28.0.12,445/tcp,Samba DoS Vulnerability (CVE-2020-10704)
+7.5,172.28.0.12,445/tcp,Samba AD DC Principal Modification Vulnerability (CVE-2018-16860)
+7.4,172.28.0.12,445/tcp,Samba Server 'SMB3' MitM Vulnerability (CVE-2017-12151)
+7.4,172.28.0.12,445/tcp,Samba Server 'SMB 1/2/3' MitM Vulnerability (CVE-2017-12150)
+7.1,172.28.0.12,445/tcp,Samba Server 'SMB1' Memory Information Leak Vulnerability (CVE-2017-12163)

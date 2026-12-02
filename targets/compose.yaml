@@ -1,0 +1,87 @@
+name: vapt-targets
+
+# Isolated lab network: containers here cannot reach the internet or the LAN,
+# and nothing is published to the host. Only the scanner engine and the
+# toolbox are attached to it (see ../greenbone/compose.lab.yaml).
+networks:
+  lab:
+    name: vapt-lab-net
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
+
+volumes:
+  dvwa-db-data:
+
+services:
+  # --- Web targets -------------------------------------------------------
+  db:
+    image: docker.io/library/mariadb:10
+    environment:
+      - MYSQL_ROOT_PASSWORD=dvwa
+      - MYSQL_DATABASE=dvwa
+      - MYSQL_USER=dvwa
+      - MYSQL_PASSWORD=p@ssw0rd
+    volumes:
+      - dvwa-db-data:/var/lib/mysql
+    networks:
+      lab:
+        ipv4_address: 172.28.0.9
+    restart: unless-stopped
+
+  dvwa:
+    image: ghcr.io/digininja/dvwa:latest
+    environment:
+      - DB_SERVER=db
+    depends_on:
+      - db
+    networks:
+      lab:
+        ipv4_address: 172.28.0.10
+    restart: unless-stopped
+
+  juice-shop:
+    image: bkimminich/juice-shop:latest
+    networks:
+      lab:
+        ipv4_address: 172.28.0.11
+    restart: unless-stopped
+
+  # --- Network-service targets (Vulhub) ------------------------------------
+  samba:
+    image: vulhub/samba:4.6.3
+    tty: true
+    volumes:
+      - ./samba/smb.conf:/usr/local/samba/etc/smb.conf
+    networks:
+      lab:
+        ipv4_address: 172.28.0.12
+    restart: unless-stopped
+
+  redis:
+    image: vulhub/redis:4.0.14
+    networks:
+      lab:
+        ipv4_address: 172.28.0.13
+    restart: unless-stopped
+
+  tomcat:
+    image: vulhub/tomcat:8.0
+    volumes:
+      - ./tomcat/tomcat-users.xml:/usr/local/tomcat/conf/tomcat-users.xml
+      - ./tomcat/context.xml:/usr/local/tomcat/webapps/manager/META-INF/context.xml
+      - ./tomcat/context.xml:/usr/local/tomcat/webapps/host-manager/META-INF/context.xml
+    networks:
+      lab:
+        ipv4_address: 172.28.0.14
+    restart: unless-stopped
+
+  # --- Our own tools container (manual verification) ------------------------
+  toolbox:
+    build: ./toolbox
+    image: vapt-toolbox:local
+    command: sleep infinity
+    networks:
+      lab:
+        ipv4_address: 172.28.0.20

@@ -1,0 +1,6 @@
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	myshare         Disk      
+	IPC$            IPC       IPC Service (Samba Server Version 4.6.3)
+SMB1 disabled -- no workgroup available

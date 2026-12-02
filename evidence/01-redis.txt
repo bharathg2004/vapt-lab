@@ -1,0 +1,22 @@
+# Server
+redis_version:4.0.14
+redis_git_sha1:00000000
+redis_git_dirty:0
+redis_build_id:3914f9509eb3b682
+redis_mode:standalone
+os:Linux 6.18.33.2-microsoft-standard-WSL2 x86_64
+arch_bits:64
+multiplexing_api:epoll
+atomicvar_api:atomic-builtin
+gcc_version:6.3.0
+process_id:1
+run_id:8946d50cfa2e9c9fb11e160803661dc2a9b34e09
+tcp_port:6379
+uptime_in_seconds:2311
+uptime_in_days:0
+hz:10
+lru_clock:1050829
+executable:/data/redis-server
+config_file:
+requirepass
+

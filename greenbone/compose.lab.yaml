@@ -1,0 +1,18 @@
+# Lab overrides for Greenbone's official compose.yaml (kept unmodified).
+# Use: docker compose -f compose.yaml -f compose.lab.yaml up -d
+services:
+  nginx:
+    # Official file also publishes 443 (would clash with the Wazuh dashboard).
+    ports: !override
+      - 127.0.0.1:9392:9392
+
+  ospd-openvas:
+    # Scanner engine also joins the isolated target network.
+    networks:
+      - default
+      - lab
+
+networks:
+  lab:
+    name: vapt-lab-net
+    external: true

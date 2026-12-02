@@ -1,0 +1,5 @@
+greenbone/.admin-password
+scan_report_id.txt
+scan_task_id.txt
+scan_progress.log
+evidence/openvas_report_raw.xml
